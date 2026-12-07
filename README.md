@@ -10,6 +10,13 @@ showcase of what I've shipped and what I'm building now.
 A from-scratch Android browser (Kotlin / Jetpack Compose, arm64) built
 around AI agents:
 
+<p>
+  <img src="assets/bree-mcp-panel.png" width="290" alt="Bree MCP server and HTTPS tunnel settings panel (URL and token hidden)">
+  <img src="assets/bree-particle-vanish.gif" width="290" alt="Particle-vanish animation closing a panel in Bree">
+</p>
+
+*Left: built-in MCP server + HTTPS tunnel settings. Right: particle-vanish panel closing, captured on a real device.*
+
 - **Multi-Space browsing** — isolated workspaces, each with its own tabs,
   with a pill-capsule tab UI and morphing transitions between states
 - **Built-in MCP server** — Streamable HTTP MCP endpoint with OAuth 2.1 +
